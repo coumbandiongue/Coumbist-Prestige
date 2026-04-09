@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coumbist Prestige – Salon de Coiffure</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-logo">Coumbist <span>Prestige</span></div>
+    <ul class="nav-links">
+      <li><a href="#" class="active" onclick="showSection('accueil', this)">Accueil</a></li>
+      <li><a href="#" onclick="showSection('coiffures', this)">Coiffures</a></li>
+      <li><a href="#" onclick="showSection('apropos', this)">À propos</a></li>
+      <li><a href="#" onclick="showSection('contact', this)">Contact</a></li>
+      <li><a href="#" onclick="showSection('rdv', this)">Rendez-vous</a></li>
+    </ul>
+    <button class="nav-cta" onclick="showSection('rdv', null)">Prendre RDV</button>
+    <div class="burger" id="burgerBtn" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" onclick="showSection('accueil', null); toggleMobile()">Accueil</a>
+    <a href="#" onclick="showSection('coiffures', null); toggleMobile()">Coiffures</a>
+    <a href="#" onclick="showSection('apropos', null); toggleMobile()">À propos</a>
+    <a href="#" onclick="showSection('contact', null); toggleMobile()">Contact</a>
+    <a href="#" onclick="showSection('rdv', null); toggleMobile()">Rendez-vous</a>
+  </div>
+
+  <section id="accueil" class="active">
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-lines"></div>
+      <div class="hero-content">
+        <div class="hero-tag">✦ Salon de Coiffure Premium – Dakar</div>
+        <h1 class="hero-title">
+          Coumbist
+          <em>Prestige</em>
+        </h1>
+        <p class="hero-subtitle">L'art de la coiffure africaine réinterprété avec élégance</p>
+        <div class="hero-btns">
+          <button class="btn-gold" onclick="showSection('rdv', null)">Prendre rendez-vous</button>
+          <button class="btn-outline" onclick="showSection('coiffures', null)">Nos coiffures</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coiffures">
+    <div class="section-header">
+      <div class="section-tag">✦ Notre savoir-faire</div>
+      <h2 class="section-title">Nos <em>Coiffures</em></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="coiffures-grid">
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="0">
+          <div class="slide"><div class="slide-img"><img src="images/renversee1.jpeg" alt="Tresses renversées" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/renversee2.jpeg" alt="Tresses renversées" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/renversee3.jpeg" alt="Tresses renversées" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(0)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(0)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresses <em>renversées</em></div>
+        </div>
+      </div>
+
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="1">
+          <div class="slide"><div class="slide-img"><img src="images/fatou1.jpeg" alt="Tresse Fatou" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/fatou2.jpeg" alt="Tresse Fatou" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/fatou3.jpeg" alt="Tresse Fatou" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(1)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(1)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresse <em>Fatou</em></div>
+        </div>
+      </div>
+
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="2">
+          <div class="slide"><div class="slide-img"><img src="images/carre1.jpeg" alt="Tresse mèches coupe carré" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/carre2.jpeg" alt="Tresse mèches coupe carré" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/carre3.jpeg" alt="Tresse mèches coupe carré" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(2)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(2)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresse mèches coupe <em>carré</em></div>
+        </div>
+      </div>
+
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="3">
+          <div class="slide"><div class="slide-img"><img src="images/boucle1.jpeg" alt="Tresse bouclées" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/boucle2.jpeg" alt="Tresse bouclées" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/boucle3.jpeg" alt="Tresse bouclées" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(3)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(3)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresse <em>bouclées</em></div>
+        </div>
+      </div>
+
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="4">
+          <div class="slide"><div class="slide-img"><img src="images/africaine1.jpeg" alt="Tresse traditionnelles africaine" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/africaine2.jpeg" alt="Tresse traditionnelles africaine" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/africaine3.jpeg" alt="Tresse traditionnelles africaine" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(4)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(4)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresse traditionnelles <em>africaine</em></div>
+        </div>
+      </div>
+
+      <div class="coiffure-card">
+        <div class="slider-container" data-slider="5">
+          <div class="slide"><div class="slide-img"><img src="images/enfant1.jpeg" alt="Tresse pour enfants" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/enfant2.jpeg" alt="Tresse pour enfants" /></div></div>
+          <div class="slide"><div class="slide-img"><img src="images/enfant3.jpeg" alt="Tresse pour enfants" /></div></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button class="arrow-btn" onclick="prevSlide(5)">&#8592;</button>
+              <button class="arrow-btn" onclick="nextSlide(5)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="coiffure-info">
+          <div class="coiffure-name">Tresse pour <em>enfants</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apropos">
+    <div class="section-header">
+      <div class="section-tag">✦ Notre histoire</div>
+      <h2 class="section-title">À <em>Propos</em> de nous</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="apropos-centered-content">
+      <p class="apropos-desc">
+        Fondé avec passion et dévouement, Coumbist Prestige est bien plus qu’un salon de coiffure : c’est un véritable sanctuaire de beauté où chaque cliente est mise en valeur avec soin et élégance. Nous célébrons la beauté naturelle de la femme africaine à travers des coiffures qui allient harmonieusement tradition et modernité.
+      </p>
+      <p class="apropos-desc">
+        Notre équipe de coiffeuses qualifiées maîtrise aussi bien les tresses traditionnelles sénégalaises que les tendances internationales, afin de vous offrir un résultat toujours soigné et à la hauteur de vos attentes.
+      </p>
+      <ul class="values-list">
+        <li><span>✦</span> Expertise et maîtrise des techniques africaines et modernes</li>
+        <li><span>✦</span> Utilisation de produits naturels et de qualité</li>
+        <li><span>✦</span> Hygiène irréprochable et cadre accueillant</li>
+        <li><span>✦</span> Une attention personnalisée pour chaque cliente</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-header">
+      <div class="section-tag">✦ Nous trouver</div>
+      <h2 class="section-title">Contactez-<em>nous</em></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="contact-centered-content">
+      <div class="contact-info-block">
+        <p class="contact-intro">
+          Nous sommes à votre écoute pour toute question ou demande de renseignements. N'hésitez pas à nous contacter directement.
+        </p>
+        <div class="contact-item">
+          <span class="contact-item-label">Téléphone</span>
+          <div class="contact-item-value">78 786 57 13</div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Disponibilité</span>
+          <div class="contact-item-value">Lundi – Samedi<br>09h00 – 20h00</div>
+        </div>
+        <a href="https://wa.me/221787865713" target="_blank" class="whatsapp-btn">
+          <span class="whatsapp-icon">💬</span>
+          Écrire sur WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="rdv">
+    <div class="section-header">
+      <div class="section-tag">✦ Réservation</div>
+      <h2 class="section-title">Prise de <em>Rendez-vous</em></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="rdv-inner">
+      <div class="rdv-card">
+        <p class="rdv-intro">Veuillez remplir vos informations pour réserver votre séance.</p>
+        <div id="rdvFormFields">
+          <div class="rdv-grid">
+            <div class="input-group">
+              <label>Nom</label>
+              <input type="text" id="rdvNom" placeholder="Votre nom" />
+            </div>
+            <div class="input-group">
+              <label>Prénom</label>
+              <input type="text" id="rdvPrenom" placeholder="Votre prénom" />
+            </div>
+            <div class="input-group" style="grid-column: 1 / -1;">
+              <label>Téléphone (WhatsApp)</label>
+              <input type="tel" id="rdvTel" placeholder="Ex: 77 000 00 00" />
+            </div>
+            <button class="btn-gold" style="grid-column: 1 / -1; align-self:stretch; text-align:center;" onclick="submitRdv()">
+              ✦ Confirmer le rendez-vous
+            </button>
+          </div>
+        </div>
+        <div class="rdv-success" id="rdvSuccess">
+          <div class="success-icon">✓</div>
+          <div class="success-title">Merci <em>beaucoup !</em></div>
+          <p class="success-msg">
+            Merci d'avoir pris rendez-vous chez Coumbist Prestige, vous serez contacté(e) dans les plus brefs délais via WhatsApp.
+          </p>
+          <button class="btn-outline" style="margin-top:1rem;" onclick="resetRdv()">
+            Nouveau rendez-vous
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer" style="display:none;">
+    <div class="footer-logo">Coumbist <em>Prestige</em></div>
+    <p class="footer-copy">© 2025 Coumbist Prestige by Coumba Wade NDIONGUE . Dakar, Sénégal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
